@@ -1,0 +1,9 @@
+<nav class="navbar">
+  <div class="logo">🚌 Perua Escolar Express</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Sobre</a></li>
+    <li><a href="servicos.html">Serviços</a></li>
+    <li><a href="rotas.html">Rotas</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>

@@ -1,0 +1,7 @@
+perua-escolar/
+│
+├── index.html       → Página inicial / Sobre
+├── servicos.html    → Serviços
+├── rotas.html       → Rotas
+├── contato.html     → Contato
+└── style.css        → CSS compartilhado
